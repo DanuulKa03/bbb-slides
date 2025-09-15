@@ -47,6 +47,8 @@ coming soon!
 
 ## Пример
 
+Скрипт автоматом определяет количество слайдов в презентации.
+
 ```shell
 python3 bbb_download_simple_pdf_t1.py \
   --base "https://bbb02.tversu.ru/bigbluebutton/presentation/<unic_id_1>/<unic-id_2>/<unic-id_3>/svg/20" \
